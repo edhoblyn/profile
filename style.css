@@ -1,10 +1,10 @@
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@600;700&display=swap");
-@import url(components/cards.css);
-@import url(components/expand.css);
-@import url(components/socials.css);
-@import url(components/container.css);
-@import url(components/responsive.css);
-@import url(components/profile_img.css);
+@import url("components/cards.css");
+@import url("components/expand.css");
+@import url("components/socials.css");
+@import url("components/container.css");
+@import url("components/responsive.css");
+@import url("components/profile_img.css");
 
 /* Page */
 body {

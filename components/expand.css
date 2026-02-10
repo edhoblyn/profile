@@ -1,0 +1,17 @@
+/* Expandable sections */
+.expand {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 12px;
+}
+
+.expand summary {
+  cursor: pointer;
+  font-weight: 750;
+}
+
+.expand ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}

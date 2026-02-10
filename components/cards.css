@@ -1,0 +1,9 @@
+/* Cards */
+.card {
+  background: #2F4F4F;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border-top: 4px solid black;
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+}

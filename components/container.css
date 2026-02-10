@@ -1,0 +1,10 @@
+/* Container */
+.container {
+  width: 800px;
+  margin: 40px auto;
+}
+
+/* Center top card */
+.container > .card:first-child {
+  text-align: center;
+}

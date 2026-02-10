@@ -1,0 +1,16 @@
+/* Social icons */
+.socials {
+  list-style: none;
+  padding-left: 0;
+  text-align: center;
+}
+
+.socials li {
+  display: inline-block;
+  margin: 0 12px;
+}
+
+.socials a {
+  font-size: 28px;
+  color: #4f46e5;
+}

@@ -1,0 +1,9 @@
+/* Profile image */
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin: 18px auto;
+  display: block;
+  border: 4px solid #e0e7ff;
+}
